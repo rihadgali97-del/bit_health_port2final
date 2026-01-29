@@ -1,0 +1,11 @@
+/* App specific styles can go here */
+/* Most global styles are now in index.css and theme.css */
+
+.page-container {
+  flex: 1;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
